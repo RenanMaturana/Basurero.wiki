@@ -1,0 +1,1 @@
+El proyecto esta desarrollado en c#.net, utilizando también como motor de base de datos MySQL y para lo que viene siendo las vistas o el front-end se utilizó el framework Bootstrap.

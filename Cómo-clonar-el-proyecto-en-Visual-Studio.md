@@ -8,6 +8,6 @@ Una vez obtenido el link del proyecto, abrimos Visual Studio y en el inicio del 
 
 
 # Extensiones necesarias para la ejecucion del proyecto.
-Para ejecutar este proyecto se tiene que instalar conectores mysql a nuestro sistema como:
+Para ejecutar este proyecto se tiene que instalar conectores mysql a nuestro sistema:
 - Mysql-connector-net-6.9.12
 - Mysql-for-visualstudio-2.0.5

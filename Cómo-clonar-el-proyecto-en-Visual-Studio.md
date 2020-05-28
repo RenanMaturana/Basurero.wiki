@@ -5,3 +5,7 @@ Para obtener el link se debe hacer lo siguiente:
 
 # Clonar el proyecto en Visual Studio
 Una vez obtenido el link del proyecto, abrimos Visual Studio y en el inicio del IDE nos saldrá la opción de: _"Clonar o extraer código del repositorio"_, pinchamos ahí y nos pedirá que copiemos el link que obtuvimos anteriormente además de seleccionar el directorio en donde se guardará el proyecto. Una vez realizado esto, pinchamos en "clonar" y listo, nuestro proyecto comenzará a clonarse.
+
+
+# Ejemplo de titulo
+Ejemplo de contenido
